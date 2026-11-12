@@ -86,6 +86,7 @@ SITE_MENU = [
     ]),
     ('Developers', [
         ('developers/index.html', 'Overview'),
+        ('lib/index.html', 'Libraries'),
         ('developers/contributing.html', 'Contributing'),
         ('developers/style.html', 'Style Guide'),
         ('developers/testing.html', 'Test Practices'),
