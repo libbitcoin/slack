@@ -36,6 +36,7 @@ SITE_MENU = [
         ('building/status.html', 'Build Status'),
         ('building/index.html', 'Building'),
         ('packages/index.html', 'Packages'),
+        ('versions/index.html', 'Versions and Migration'),
     ]),
     ('Configuration', [
         ('configuration/index.html', 'Overview'),
@@ -44,16 +45,19 @@ SITE_MENU = [
         ('configuration/setups.html', 'Common Setups'),
         ('configuration/ports.html', 'Conventional Ports'),
         ('configuration/store.html', 'Store Settings'),
+        ('configuration/migration.html', 'Store Migration'),
+        ('configuration/forks.html', 'Soft Forks'),
         ('configuration/services.html', 'Service Settings'),
         ('configuration/performance.html', 'Performance Settings'),
         ('configuration/reference.html', 'Settings Reference'),
         ('configuration/bx.html', 'BX Settings'),
     ]),
     ('Performance', [
-        ('sync.html', 'Sync BS'),
+        ('sync.html', 'Synchronize'),
         ('footprint.html', 'Footprint'),
         ('computation.html', 'Computation'),
         ('interface-performance.html', 'Interfaces'),
+        ('mining.html', 'Mining'),
     ]),
     ('Architecture', [
         ('architecture/index.html', 'Overview'),
@@ -80,6 +84,8 @@ SITE_MENU = [
         ('interfaces/esplora.html', 'Esplora'),
         ('interfaces/stratum-v1.html', 'Stratum v1'),
         ('interfaces/stratum-v2.html', 'Stratum v2'),
+        ('interfaces/clients.html', 'Client Compatibility'),
+        ('interfaces/deviations.html', 'Standards Deviations'),
     ]),
     ('Client', [
         ('client/commands.html', 'BX Commands'),
@@ -90,6 +96,7 @@ SITE_MENU = [
         ('developers/contributing.html', 'Contributing'),
         ('developers/style.html', 'Style Guide'),
         ('developers/testing.html', 'Test Practices'),
+        ('developers/wallets.html', 'Wallets'),
     ]),
     ('about.html', 'About'),
 ]
@@ -541,6 +548,7 @@ def page(title, path, prefix, body, description, image=None, robots=''):
 <link rel="canonical" href="%s%s">
 <link rel="icon" type="image/svg+xml" href="%sfavicon.svg">
 <link rel="stylesheet" href="%sstyle.css">
+<script src="%s../skins/skins.js"></script>
 %s
 %s
 </head>
@@ -549,7 +557,7 @@ def page(title, path, prefix, body, description, image=None, robots=''):
 <script src="%sapp.js"></script>
 </body>
 </html>
-''' % (title, description, SITE, path, prefix, prefix, tags, guard(path),
+''' % (title, description, SITE, path, prefix, prefix, prefix, tags, guard(path),
        body, prefix)
 
 
