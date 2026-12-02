@@ -84,6 +84,7 @@ SITE_MENU = [
         ('interfaces/esplora.html', 'Esplora'),
         ('interfaces/stratum-v1.html', 'Stratum v1'),
         ('interfaces/stratum-v2.html', 'Stratum v2'),
+        ('interfaces/stratum-local.html', 'Stratum Local'),
         ('interfaces/clients.html', 'Client Compatibility'),
         ('interfaces/deviations.html', 'Standards Deviations'),
     ]),
