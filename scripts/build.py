@@ -99,7 +99,11 @@ SITE_MENU = [
         ('developers/testing.html', 'Test Practices'),
         ('developers/wallets.html', 'Wallets'),
     ]),
-    ('about.html', 'About'),
+    ('About', [
+        ('about.html', 'Overview'),
+        ('news/index.html', 'News'),
+        ('firsts.html', 'Firsts'),
+    ]),
 ]
 
 esc = html.escape
@@ -569,11 +573,11 @@ def mast(prefix, title, lede, extra=''):
         if isinstance(target, list):
             links = ''.join('<a href="%s%s">%s</a>' % (root, href, name)
                 for href, name in target)
-            items += ('<details class="drop" name="site"><summary>%s</summary>'
-                '<div>%s</div></details>' % (label, links))
+            drop = 'drop here' if label == 'About' else 'drop'
+            items += ('<details class="%s" name="site"><summary>%s</summary>'
+                '<div>%s</div></details>' % (drop, label, links))
         else:
-            here = ' class="here"' if label == 'about.html' else ''
-            items += '<a href="%s%s"%s>%s</a>' % (root, label, here, target)
+            items += '<a href="%s%s">%s</a>' % (root, label, target)
     return '''<header class="mast">
 <a href="%s" aria-label="libbitcoin.org"><img class="logo" src="%slogo.svg" alt="libbitcoin"></a>
 <div class="eyebrow">Full stack Bitcoin software</div>
