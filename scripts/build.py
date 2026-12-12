@@ -85,6 +85,8 @@ SITE_MENU = [
         ('interfaces/stratum-v1.html', 'Stratum v1'),
         ('interfaces/stratum-v2.html', 'Stratum v2'),
         ('interfaces/stratum-local.html', 'Stratum Local'),
+        ('interfaces/accounting.html', 'Accounting'),
+        ('interfaces/statsd.html', 'StatsD'),
         ('interfaces/clients.html', 'Client Compatibility'),
         ('interfaces/deviations.html', 'Standards Deviations'),
     ]),
