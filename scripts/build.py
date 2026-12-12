@@ -29,7 +29,7 @@ CODE_TYPES = {'text', 'cpp', 'c', 'python', 'shell', 'diff', 'javascript',
 SITE_MENU = [
     ('index.html', 'Home'),
     ('Getting Started', [
-        ('download/index.html', 'Download BS'),
+        ('download/index.html', 'Download'),
         ('start/index.html', 'Quick Start'),
         ('building/platforms.html', 'Platform Coverage'),
         ('configuration/public.html', 'Community Servers'),
@@ -87,6 +87,7 @@ SITE_MENU = [
         ('interfaces/stratum-local.html', 'Stratum Local'),
         ('interfaces/accounting.html', 'Accounting'),
         ('interfaces/statsd.html', 'StatsD'),
+        ('interfaces/monitoring.html', 'Monitoring'),
         ('interfaces/clients.html', 'Client Compatibility'),
         ('interfaces/deviations.html', 'Standards Deviations'),
     ]),
